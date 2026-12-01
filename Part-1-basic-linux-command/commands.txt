@@ -1,0 +1,60 @@
+Part 1 – Basic Linux commands 
+1. Create /opt/company (if your VM does not permit writing under /opt, use ~/company and mention the
+change).
+ans 
+mkdir ~/company
+
+2. Inside it, create logs, backup, scripts and config directories
+ans 
+cd company
+pwd
+mkdir logs
+mkdir backup
+mkdir script
+mkdir config
+
+3. Create five sample .log files inside logs.
+ans
+cd logs
+touch file1.log 
+touch file2.log 
+touch file3.log 
+touch file4.log
+touch file5.log
+
+4. Create application.log, copy it into backup, and rename the original to app-2026.log.
+ans
+touch application.log
+ls
+cp application.log ~/company/backup/
+cd ..
+cd backup
+ls
+cd ..
+cd logs
+mv application.log app-2026.log
+ls
+
+5. Move one file from logs to backup.
+ans
+mv file5.log ~/company/backup/
+cd ..
+cd backup
+ls
+
+6. Find all .log files under the company directory.
+ans 
+cd ..
+ls
+find home/ubuntu/company -type f -name "*.log" 
+
+7. Display file permissions, ownership and the current working directory.
+ans
+ls -l
+ls -lr
+pwd
+
+8. Create a directory listing and save it to directory_listing.txt
+ans
+mkdir listing > directory_listing.txt
+?
