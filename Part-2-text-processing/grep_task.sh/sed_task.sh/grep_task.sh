@@ -44,6 +44,7 @@ ans
 first 5 
 head -n 5 server.log
 last 3
+tail -n 3 server.log
 
 14. Search for error regardless of letter case.
 ans
