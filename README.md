@@ -6,12 +6,6 @@
 
 This repository contains my Linux Practical Assignment covering Linux fundamentals, text processing, shell scripting, incident troubleshooting and server health monitoring.
 
-## Environment
-
-**Linux Distribution:** [Your Linux Distribution]
-
-**Version:** [Your Linux Version]
-
 ## Assignment Structure
 
 - Part 1: Basic Linux Commands
