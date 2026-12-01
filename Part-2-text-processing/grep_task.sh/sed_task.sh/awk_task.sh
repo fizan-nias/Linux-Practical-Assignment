@@ -17,11 +17,11 @@ since it is comma sepaerted we have to use -F','
 
 16. Display only employee names and departments.
 ans 
-awk -F',' '{print $2,$3}' employees.txt
+awk -F',' '{print $2,$3}' employee.txt
 
 17. Display employees working in DevOps.
 ans 
-awk -F',' '$3=="Devops"{print}' employee.txt
+awk -F',' '$3=="DevOps"{print}' employee.txt
 
 18. Display employees whose salary is greater than 40000.
 ans
@@ -29,7 +29,7 @@ awk -F',' '{if($4 > 40000) print}' employee.txt
 
 19. Display employees based in Bangalore.
 ans
-awk -F',' '$5=="Banglore"{print}' employee.txt
+awk -F',' '$5=="Bangalore"{print}' employee.txt
 
 20. Count the number of employees in each department.
 ans
@@ -39,4 +39,4 @@ ans
 
 22. Sort employee records by salary
 ans 
-sort -k3,3n employees.txt
+sort -t',' -k4,4n employee.txt
